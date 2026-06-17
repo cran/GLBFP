@@ -1,11 +1,19 @@
 Package: GLBFP
 Type: Package
 Title: General Linear Blend Frequency Polygon Density Estimation
-Version: 0.5.1
-Authors@R: person(given = "Aurélien",
-                  family = "Nicosia",
-                  role = c("aut", "cre"),
-                  email = "aurelien.nicosia@mat.ulaval.ca")
+Version: 0.5.2
+Authors@R: c(
+    person(given = "Aurélien",
+           family = "Nicosia",
+           role = c("aut", "cre"),
+           email = "aurelien.nicosia@mat.ulaval.ca"),
+    person(given = "Thierry",
+           family = "Duchesne",
+           role = "aut"),
+    person(given = "Michel",
+           family = "Carbon",
+           role = "aut")
+    )
 Description: Implements nonparametric density estimation with Averaged Shifted
     Histogram (ASH), Linear Blend Frequency Polygon (LBFP), and General Linear
     Blend Frequency Polygon (GLBFP) estimators. The package provides pointwise
@@ -27,8 +35,10 @@ Encoding: UTF-8
 LazyData: true
 RoxygenNote: 7.3.3
 NeedsCompilation: no
-Packaged: 2026-06-08 10:37:16 UTC; aureliennicosia
-Author: Aurélien Nicosia [aut, cre]
+Packaged: 2026-06-17 14:54:46 UTC; aureliennicosia
+Author: Aurélien Nicosia [aut, cre],
+  Thierry Duchesne [aut],
+  Michel Carbon [aut]
 Maintainer: Aurélien Nicosia <aurelien.nicosia@mat.ulaval.ca>
 Repository: CRAN
-Date/Publication: 2026-06-16 19:20:02 UTC
+Date/Publication: 2026-06-17 21:50:17 UTC

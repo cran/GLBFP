@@ -40,7 +40,7 @@ head(as.data.frame(grid_fit))
 ## -----------------------------------------------------------------------------
 plot(grid_fit, contour = TRUE)
 
-## -----------------------------------------------------------------------------
-surface <- plot(grid_fit, contour = FALSE)
-surface
+## ----eval = FALSE-------------------------------------------------------------
+# surface <- plot(grid_fit, contour = FALSE)
+# surface
 

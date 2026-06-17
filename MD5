@@ -1,6 +1,6 @@
-1ee5df748aad404237acff7dbc43ac4b *DESCRIPTION
+baa3687ae7e71fba663e93f4c18c318a *DESCRIPTION
 98162fb8ea957a8d73a027037b595d78 *NAMESPACE
-2c25a1111ee73ff3ab60ca4dda2e1e18 *NEWS.md
+177c33593eb2a91209ec924824e643c7 *NEWS.md
 f67d5b7844e5a0f05db76ca5c5f847f8 *R/ASH.R
 c3e24ba10633cea26ec3721cb6a45de5 *R/ASH_estimate.R
 dc92fc69af18bc793b6d5e09bf90fe6d *R/GLBFP-package.R
@@ -25,7 +25,7 @@ b8821eac178137f90455c0710f4bf39e *R/s3_helpers.R
 c6cded5c756282d47a47f36647054571 *README.md
 dd9a2ea1138a7c959ab4bc5f4f25dc9a *build/vignette.rds
 10ff00b4e6215739a520f9f76984603a *data/ashua.rda
-10d4f2d36dfee2ebba954420308a47d7 *inst/CITATION
+af5346f83d67b404addbb243c21fbfee *inst/CITATION
 625ac65159d1c012b1283b79f3231f0b *inst/bench/run_validation.R
 6ad2aa1a6f0bd8bf905772de3f4c32c1 *inst/bench/sim_scenarios.R
 2a6ab853ca3df3ce4861c954a140643e *inst/doc/GLBFP_estimation.R
@@ -45,16 +45,16 @@ aec4595fcaaadbaeb1ff2b94cad391be *inst/doc/GLBFP_objects_and_s3.Rmd
 84364d57df7bfb19cb407046f68bb988 *inst/doc/GLBFP_objects_and_s3.html
 5f0cf71ebe2177db196e20c415266e0f *inst/doc/GLBFP_validation.R
 ea65c5976b5f544406ad371707b3f878 *inst/doc/GLBFP_validation.Rmd
-e578b479c43a3e7bb52d167790ab82b6 *inst/doc/GLBFP_validation.html
+c8222bf072703387d6ea3509f0684a1a *inst/doc/GLBFP_validation.html
 cbce94a418e33878636755eca1056ec0 *inst/doc/getting-started.R
 9465dd63fc899acccbcb4f17943f0ebe *inst/doc/getting-started.Rmd
 f921b5b46e2152bd578b47e52212aeac *inst/doc/getting-started.html
 3b22e2ad63ff485f4feb1ba6f4e0b653 *inst/doc/glbfp-theory-brief.R
 a63d2aad433f5513cb1d626d88172414 *inst/doc/glbfp-theory-brief.Rmd
 c10e363f9ff9d0306e5ade109ec8a25c *inst/doc/glbfp-theory-brief.html
-932b57a84fcd87bb26e7e24848f8512f *inst/doc/two-dimensional-density.R
-2770eb6161aa8d543c69041ca1590294 *inst/doc/two-dimensional-density.Rmd
-a271bdb5d840f69ccdfb98b69209064a *inst/doc/two-dimensional-density.html
+e7d7a76457f832e5a7bafe69718702ec *inst/doc/two-dimensional-density.R
+17dade16a9f9173aa492cf708a534ef9 *inst/doc/two-dimensional-density.Rmd
+9d4c87513c1c1de24ebe206854d3c508 *inst/doc/two-dimensional-density.html
 907c2bf306cce97612637bc7b2bc254c *man/ASH.Rd
 2293f64ec0a1472832d15d53648dcb38 *man/ASH_estimate.Rd
 e2e9378acab58e75ef1c762b7b41ff8f *man/GLBFP-package.Rd
@@ -86,4 +86,4 @@ aec4595fcaaadbaeb1ff2b94cad391be *vignettes/GLBFP_objects_and_s3.Rmd
 ea65c5976b5f544406ad371707b3f878 *vignettes/GLBFP_validation.Rmd
 9465dd63fc899acccbcb4f17943f0ebe *vignettes/getting-started.Rmd
 a63d2aad433f5513cb1d626d88172414 *vignettes/glbfp-theory-brief.Rmd
-2770eb6161aa8d543c69041ca1590294 *vignettes/two-dimensional-density.Rmd
+17dade16a9f9173aa492cf708a534ef9 *vignettes/two-dimensional-density.Rmd
